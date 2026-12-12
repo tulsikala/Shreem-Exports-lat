@@ -1,0 +1,513 @@
+{
+  "version": 1,
+  "targets": [
+    "src/app",
+    "src/components"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "src/app/about/page.tsx",
+      "file": "src/app/about/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/app/contact/page.tsx",
+      "file": "src/app/contact/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "field",
+      "value": "_next",
+      "line": 66,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "_subject",
+      "line": 67,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "_captcha",
+      "line": 68,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "_template",
+      "line": 69,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "name",
+      "line": 73,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "email",
+      "line": 81,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "subject",
+      "line": 92,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "message",
+      "line": 101,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/gallery/page.tsx",
+      "file": "src/app/gallery/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/app/globals.css",
+      "file": "src/app/globals.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/app/layout.tsx",
+      "file": "src/app/layout.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "main-content",
+      "line": 74,
+      "file": "src/app/layout.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/page.tsx",
+      "file": "src/app/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/request-quote",
+      "line": 72,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/products",
+      "line": 78,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/about",
+      "line": 189,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/request-quote",
+      "line": 318,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "mailto:business@shreemexports.online",
+      "line": 324,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/privacy/page.tsx",
+      "file": "src/app/privacy/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/app/products/page.tsx",
+      "file": "src/app/products/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/request-quote",
+      "line": 67,
+      "file": "src/app/products/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/products/[slug]/page.tsx",
+      "file": "src/app/products/[slug]/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/products",
+      "line": 73,
+      "file": "src/app/products/[slug]/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/request-quote",
+      "line": 198,
+      "file": "src/app/products/[slug]/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/request-quote/page.tsx",
+      "file": "src/app/request-quote/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "field",
+      "value": "_next",
+      "line": 45,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "_subject",
+      "line": 46,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "_captcha",
+      "line": 47,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "_template",
+      "line": 48,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "name",
+      "line": 52,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "company",
+      "line": 56,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "email",
+      "line": 62,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "phone",
+      "line": 66,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "product_category",
+      "line": 71,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "quantity",
+      "line": 85,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "destination_country",
+      "line": 89,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "additional_details",
+      "line": 94,
+      "file": "src/app/request-quote/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/terms/page.tsx",
+      "file": "src/app/terms/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/app/thank-you/page.tsx",
+      "file": "src/app/thank-you/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 63,
+      "file": "src/app/thank-you/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/products",
+      "line": 70,
+      "file": "src/app/thank-you/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/home/GlobalReachMap.tsx",
+      "file": "src/components/home/GlobalReachMap.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/home/HeroBackground.tsx",
+      "file": "src/components/home/HeroBackground.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/home/ScrollToSectionButton.tsx",
+      "file": "src/components/home/ScrollToSectionButton.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleClick",
+      "line": 25,
+      "file": "src/components/home/ScrollToSectionButton.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/layout/Footer.tsx",
+      "file": "src/components/layout/Footer.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 19,
+      "file": "src/components/layout/Footer.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "tel:+919010710914",
+      "line": 84,
+      "file": "src/components/layout/Footer.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "tel:+919494662503",
+      "line": 87,
+      "file": "src/components/layout/Footer.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "mailto:business@shreemexports.online",
+      "line": 93,
+      "file": "src/components/layout/Footer.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/privacy",
+      "line": 116,
+      "file": "src/components/layout/Footer.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/terms",
+      "line": 119,
+      "file": "src/components/layout/Footer.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/layout/Navbar.tsx",
+      "file": "src/components/layout/Navbar.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#main-content",
+      "line": 39,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 43,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/request-quote",
+      "line": 78,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 101,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/request-quote",
+      "line": 136,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 87,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 101,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 113,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 126,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 137,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "mobile-menu",
+      "line": 99,
+      "file": "src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/shared/LoadingScreen.backup.tsx",
+      "file": "src/components/shared/LoadingScreen.backup.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/shared/LoadingScreen.tsx",
+      "file": "src/components/shared/LoadingScreen.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/shared/PageBreadcrumb.tsx",
+      "file": "src/components/shared/PageBreadcrumb.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 40,
+      "file": "src/components/shared/PageBreadcrumb.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 47,
+      "file": "src/components/shared/PageBreadcrumb.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/breadcrumb.tsx",
+      "file": "src/components/ui/breadcrumb.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/button.tsx",
+      "file": "src/components/ui/button.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/card.tsx",
+      "file": "src/components/ui/card.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/feature-section-with-hover-effects.tsx",
+      "file": "src/components/ui/feature-section-with-hover-effects.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/input.tsx",
+      "file": "src/components/ui/input.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/map.tsx",
+      "file": "src/components/ui/map.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "path-gradient",
+      "line": 67,
+      "file": "src/components/ui/map.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "glow",
+      "line": 74,
+      "file": "src/components/ui/map.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "india-glow",
+      "line": 83,
+      "file": "src/components/ui/map.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/select.tsx",
+      "file": "src/components/ui/select.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/skeleton.tsx",
+      "file": "src/components/ui/skeleton.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/textarea.tsx",
+      "file": "src/components/ui/textarea.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/tooltip.tsx",
+      "file": "src/components/ui/tooltip.tsx",
+      "line": 1
+    }
+  ]
+}
